@@ -56,6 +56,12 @@ h1{font-size:32px;line-height:1.15;margin:6px 0 4px;font-weight:900;letter-spaci
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .stop{background:var(--chip);color:var(--ink);font-weight:700;font-size:13.5px;border-radius:999px;padding:7px 11px;white-space:nowrap}
 .stop.first,.stop.last{background:var(--sea2);color:#fff}
+.stop b{color:var(--coral);font-variant-numeric:tabular-nums;margin-right:5px}
+.stop.first b,.stop.last b{color:#ffd9a8}
+.stop.lunch{background:var(--coral);color:#fff;font-size:14.5px;padding:9px 13px;box-shadow:0 4px 14px rgba(228,87,46,.35)}
+.stop.lunch b{color:#fff}
+.lunch-banner{margin:12px 0 4px;background:var(--coral);color:#fff;border-radius:14px;padding:13px 16px;font-size:19px;font-weight:900;letter-spacing:-.01em}
+.lunch-banner small{display:block;font-size:13px;font-weight:700;opacity:.92;margin-top:2px}
 .arrow{color:var(--sub);font-weight:900;font-size:14px}
 
 /* ---------- route map ---------- */
@@ -278,16 +284,20 @@ footer{margin-top:26px;text-align:center;color:var(--sub);font-size:13px;line-he
   </section>
 
   <section class="route" aria-label="동선">
-    <h2>동선<span>되돌아가지 않고 한 바퀴</span></h2>
+    <h2>동선<span>시간순 · 되돌아가지 않고 한 바퀴</span></h2>
     <div class="flow">
-      <span class="stop first">목포역</span><span class="arrow">→</span>
-      <span class="stop">북항 케이블카</span><span class="arrow">→</span>
-      <span class="stop">원도심</span><span class="arrow">→</span>
-      <span class="stop">동부시장</span><span class="arrow">→</span>
-      <span class="stop">레테커피</span><span class="arrow">→</span>
-      <span class="stop">평화광장·갓바위</span><span class="arrow">→</span>
-      <span class="stop">종가집</span><span class="arrow">→</span>
-      <span class="stop last">목포역</span>
+      <span class="stop first"><b>09:00</b>목포역</span><span class="arrow">→</span>
+      <span class="stop"><b>09:10</b>아침 후보(모아음식점 추천)</span><span class="arrow">→</span>
+      <span class="stop"><b>09:50</b>북항 해상케이블카</span><span class="arrow">→</span>
+      <span class="stop lunch"><b>11:50</b>장터식당 점심</span><span class="arrow">→</span>
+      <span class="stop"><b>13:20</b>근대역사관 1·2관</span><span class="arrow">→</span>
+      <span class="stop"><b>14:40</b>동부시장 동부어묵</span><span class="arrow">→</span>
+      <span class="stop"><b>15:20</b>레테커피</span><span class="arrow">→</span>
+      <span class="stop"><b>16:15</b>커피창고로 에그타르트</span><span class="arrow">→</span>
+      <span class="stop"><b>16:45</b>갓바위 일몰</span><span class="arrow">→</span>
+      <span class="stop"><b>18:30</b>종가집 저녁</span><span class="arrow">→</span>
+      <span class="stop"><b>21:50</b>목포역</span><span class="arrow">→</span>
+      <span class="stop last"><b>22:25</b>복귀열차</span>
     </div>
   </section>
 
@@ -433,7 +443,7 @@ footer{margin-top:26px;text-align:center;color:var(--sub);font-size:13px;line-he
     <article class="card meal" data-time="11:50">
       <div class="top"><div class="time">11:50</div>
         <div class="head-txt"><span class="place">장터식당</span><span class="tag meal">점심</span><span class="now">다음 일정</span></div></div>
-      <div class="menu"><b>꽃게살무침</b> + <b>꽃게탕</b></div>
+      <div class="lunch-banner">점심 · 11:50 장터식당<small>꽃게살무침 + 꽃게탕</small></div>
       <p class="meta">영산로40번길 23 · 11:30~21:00 · 브레이크타임 15:00~17:30</p>
       <div class="memo"><b>점심 때 할 일</b> · 커피창고로(061-284-7439)에 전화해 오후 에그타르트 나오는 시간을 확인해 두세요.</div>
       <div class="actions">
@@ -628,16 +638,16 @@ footer{margin-top:26px;text-align:center;color:var(--sub);font-size:13px;line-he
   // 일정 순서대로의 장소. card는 아래 타임라인 카드의 순서(0부터).
   var stops=[
     {name:'목포역',            time:'09:00', lat:34.79115, lng:126.38690, card:0},
-    {name:'모아음식점 (아침 1순위)', time:'09:10', lat:34.78752, lng:126.38693, card:1},
-    {name:'목포해상케이블카 북항 승강장', time:'09:50', lat:34.79935, lng:126.37010, card:2},
-    {name:'장터식당',          time:'11:50', lat:34.78483, lng:126.38341, card:3},
-    {name:'목포근대역사관',    time:'13:20', lat:34.78598, lng:126.38157, card:4},
+    {name:'아침 후보(모아음식점 추천)', time:'09:10', lat:34.78752, lng:126.38693, card:1},
+    {name:'북항 해상케이블카', time:'09:50', lat:34.79935, lng:126.37010, card:2},
+    {name:'장터식당 점심',          time:'11:50', lat:34.78483, lng:126.38341, card:3},
+    {name:'근대역사관 1·2관',    time:'13:20', lat:34.78598, lng:126.38157, card:4},
     {name:'동부시장 동부어묵', time:'14:40', lat:34.80408, lng:126.39256, card:5},
     {name:'레테커피',          time:'15:20', lat:34.81011, lng:126.41938, card:6},
-    {name:'커피창고로 본점',   time:'16:15', lat:34.79572, lng:126.43061, card:7},
-    {name:'갓바위·평화광장',   time:'16:45', lat:34.79213, lng:126.42576, card:8},
-    {name:'종가집',            time:'18:30', lat:34.79003, lng:126.38319, card:10},
-    {name:'목포역 복귀',       time:'21:50', lat:34.79115, lng:126.38690, card:12}
+    {name:'커피창고로 에그타르트',   time:'16:15', lat:34.79572, lng:126.43061, card:7},
+    {name:'갓바위 일몰',   time:'16:45', lat:34.79213, lng:126.42576, card:8},
+    {name:'종가집 저녁',            time:'18:30', lat:34.79003, lng:126.38319, card:10},
+    {name:'목포역 복귀 · 22:25 복귀열차', time:'21:50', lat:34.79115, lng:126.38690, card:12}
   ];
   // 아침 후보 중 지도에 작은 마커로 함께 표시할 곳 (1순위 모아음식점은 2번 마커)
   var cands=[
