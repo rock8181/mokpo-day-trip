@@ -295,6 +295,7 @@ footer{margin-top:26px;text-align:center;color:var(--sub);font-size:13px;line-he
       <span class="stop"><b>15:20</b>레테커피</span><span class="arrow">→</span>
       <span class="stop"><b>16:15</b>커피창고로 에그타르트</span><span class="arrow">→</span>
       <span class="stop"><b>16:45</b>갓바위 일몰</span><span class="arrow">→</span>
+      <span class="stop"><b>17:40</b>장터진땡이 코다리찜 포장</span><span class="arrow">→</span>
       <span class="stop"><b>18:30</b>종가집 저녁</span><span class="arrow">→</span>
       <span class="stop"><b>20:00</b>1897 건맥펍 맥주 한잔</span><span class="arrow">→</span>
       <span class="stop"><b>21:40</b>목포역 도착</span><span class="arrow">→</span>
@@ -545,6 +546,20 @@ footer{margin-top:26px;text-align:center;color:var(--sub);font-size:13px;line-he
       </div>
     </article>
 
+    <article class="card" data-time="17:40">
+      <div class="top"><div class="time">17:40</div>
+        <div class="head-txt"><span class="place">장터진땡이 본점</span><span class="tag">포장</span><span class="now">다음 일정</span></div></div>
+      <div class="menu"><b>매콤 코다리찜 포장</b> · 소 30,000원 / 중 40,000원</div>
+      <p class="desc">갓바위 일몰 후 들러 코다리찜을 포장하고, 택시로 원도심 종가집 저녁으로 이동하세요.</p>
+      <p class="meta">평화로 136-1 (옥암동) · 매일 10:00~21:00 · 포장 가능</p>
+      <div class="memo"><b>전화 주문 팁</b> · 미리 전화로 포장 주문하면 대기 없이 바로 받을 수 있어요.</div>
+      <div class="actions">
+        <a class="btn map" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EB%AA%A9%ED%8F%AC%20%EC%9E%A5%ED%84%B0%EC%A7%84%EB%95%A1%EC%9D%B4%20%EB%B3%B8%EC%A0%90%20%ED%8F%89%ED%99%94%EB%A1%9C%20136-1">네이버지도</a>
+        <a class="btn" href="tel:061-287-4323">전화 061-287-4323</a>
+        <button class="check" type="button"><span class="box"></span>완료</button>
+      </div>
+    </article>
+
     <article class="card" data-time="18:00">
       <div class="top"><div class="time">18:00</div>
         <div class="head-txt"><span class="place">택시로 원도심 복귀</span><span class="tag">이동</span><span class="now">다음 일정</span></div></div>
@@ -655,9 +670,10 @@ footer{margin-top:26px;text-align:center;color:var(--sub);font-size:13px;line-he
     {name:'레테커피',          time:'15:20', lat:34.81011, lng:126.41938, card:6},
     {name:'커피창고로 에그타르트',   time:'16:15', lat:34.79572, lng:126.43061, card:7},
     {name:'갓바위 일몰',   time:'16:45', lat:34.79213, lng:126.42576, card:8},
-    {name:'종가집 저녁',            time:'18:30', lat:34.79003, lng:126.38319, card:10},
-    {name:'1897 건맥펍 맥주 한잔', time:'20:00', lat:34.78681, lng:126.38713, card:11},
-    {name:'목포역 복귀 · 22:25 복귀열차', time:'21:40', lat:34.79115, lng:126.38690, card:12}
+    {name:'장터진땡이 코다리찜 포장', time:'17:40', lat:34.80007, lng:126.43774, card:9},
+    {name:'종가집 저녁',            time:'18:30', lat:34.79003, lng:126.38319, card:11},
+    {name:'1897 건맥펍 맥주 한잔', time:'20:00', lat:34.78681, lng:126.38713, card:12},
+    {name:'목포역 복귀 · 22:25 복귀열차', time:'21:40', lat:34.79115, lng:126.38690, card:13}
   ];
   // 아침 후보 중 지도에 작은 마커로 함께 표시할 곳 (1순위 모아음식점은 2번 마커)
   var cands=[
